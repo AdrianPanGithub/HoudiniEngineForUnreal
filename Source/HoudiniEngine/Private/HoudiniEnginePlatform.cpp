@@ -214,6 +214,9 @@ void FHoudiniEngineUtils::CloseSharedMemoryHandle(const size_t& Handle)
 #else
 
 #include <filesystem>
+// POSIX shared memory declarations for macOS and Linux on 2026-09-19 18:18 CEST.
+#include <fcntl.h>
+#include <unistd.h>
 
 static void TryFindHoudiniDir(FString& OutHoudiniDir)
 {

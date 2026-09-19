@@ -106,7 +106,7 @@ class HOUDINIENGINE_API AHoudiniNode : public AActor, public IHoudiniPresetHandl
 	GENERATED_UCLASS_BODY()
 
 protected:
-	UPROPERTY(BlueprintReadOnly)
+	UPROPERTY(BlueprintReadOnly, Category = HoudiniNode)
 	TObjectPtr<UHoudiniAsset> Asset;
 
 	UPROPERTY()

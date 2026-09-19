@@ -9,6 +9,7 @@
 
 class AHoudiniNode;
 
+// UE5.8 UHT category compatibility patch applied on 2026-09-19 18:09 CEST.
 UCLASS()
 class HOUDINIENGINE_API UHoudiniAsset : public UObject
 {
@@ -18,7 +19,7 @@ protected:
 	UPROPERTY()
 	TArray<uint8> LibraryBuffer;  // Buffer containing the raw HDA OTL data.
 
-	UPROPERTY(EditAnyWhere)
+	UPROPERTY(EditAnyWhere, Category = HoudiniAsset)
 	FFilePath FilePath;
 
 	FDateTime LastEditTime = FDateTime();  // To record the .hda file edit time, if file was edited, we should automatically rebuild it
