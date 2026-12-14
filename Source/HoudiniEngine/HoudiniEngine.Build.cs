@@ -6,6 +6,8 @@ public class HoudiniEngine : ModuleRules
 {
 	public HoudiniEngine(ReadOnlyTargetRules Target) : base(Target)
 	{
+		// Keep legacy source compatible with UE5.8 Clang on 2026-09-19 18:18 CEST.
+		CppCompileWarningSettings.UnreachableCodeWarningLevel = WarningLevel.Off;
 		PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
 		
 		PublicIncludePaths.AddRange(
